@@ -31,10 +31,10 @@ src/
   config.ts                  link do Grupo VIP
   lib/form.ts                opções, UFs, máscara de telefone e validações
   pages/Index.tsx            estado e navegação entre as telas
-  components/feirao/         CampaignLayout (fundo, logo e botão padrão), Landing, FormShell, StepProgress, OptionGroup,
+  components/feirao/         CampaignLayout (fundo e botão padrão), Landing, FormShell, StepProgress, OptionGroup,
                              ContactFields, StepParts (título, LGPD, botões), SuccessScreen
   components/ui/             shadcn/ui: button, input, label, select
-  assets/                    logo oficial e foto da landing
+  assets/                    logo da campanha, mascotes, inversor e fotos
 ```
 
 ## Identidade visual
@@ -44,7 +44,7 @@ src/
 - Título da abertura: arte "Feirão Online NordSol" (`titulo-feirao.webp`), com o fundo removido para se fundir na página.
 - A abertura ocupa exatamente uma tela (`100svh`), sem rolagem; os tamanhos se ajustam à altura do aparelho
   e o mascote ocupa o espaço que sobra (some apenas em telas muito baixas).
-- Logo sempre no canto superior esquerdo.
+- Logo da campanha "Feirão Online NordSol" como título da abertura.
 - Cores em `tailwind.config.ts` (`ink`, `navy`, `sun`) e `src/index.css`.
 
 ## Imagens
