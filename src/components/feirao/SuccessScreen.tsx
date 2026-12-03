@@ -34,7 +34,7 @@ export function SuccessScreen() {
             asChild
             className={cn(
               ctaClass,
-              "mt-[2.8svh] h-[min(60px,7.4svh)] w-full max-w-[420px] px-4 text-[min(4.4vw,2.4svh)] lg:text-[17px]",
+              "mt-[2.8svh] h-[min(60px,7.4svh)] w-full max-w-[420px] px-4 text-[min(4.4vw,2.4svh)] sm:text-[17px]",
             )}
           >
             <a href={WHATSAPP_GROUP_URL} target="_blank" rel="noopener noreferrer">

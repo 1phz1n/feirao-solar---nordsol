@@ -18,7 +18,7 @@ type MascotSceneProps = {
 export function MascotScene({ src, alt, width, height, imgClassName }: MascotSceneProps) {
   return (
     <div className="relative mt-[2svh] flex min-h-0 flex-1 justify-center [@media(max-height:620px)]:hidden lg:mt-0 lg:items-end lg:justify-end">
-      <div className="relative h-full max-w-full lg:h-[88svh]" style={{ aspectRatio: `${width} / ${height}` }}>
+      <div className="relative h-full max-w-full -translate-x-[14%] lg:h-[88svh] lg:translate-x-0" style={{ aspectRatio: `${width} / ${height}` }}>
         {/* Placas solares: janela em arco atrás do tronco */}
         <div
           aria-hidden="true"
@@ -35,7 +35,7 @@ export function MascotScene({ src, alt, width, height, imgClassName }: MascotSce
           aria-hidden="true"
           width={640}
           height={507}
-          className="absolute bottom-[6%] right-[-24%] w-[46%] select-none drop-shadow-[0_14px_18px_rgba(20,41,75,0.35)] animate-in fade-in-0 slide-in-from-right-4 duration-700"
+          className="absolute bottom-[3%] right-[-42%] w-[66%] lg:right-[-38%] lg:w-[62%] select-none drop-shadow-[0_14px_18px_rgba(20,41,75,0.35)] animate-in fade-in-0 slide-in-from-right-4 duration-700"
           draggable={false}
         />
 
