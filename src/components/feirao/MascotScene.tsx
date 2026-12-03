@@ -37,7 +37,7 @@ function useImagesReady(urls: string[]) {
 }
 
 /**
- * Fundo do computador: foto real de placas solares no lado direito da tela,
+ * Fundo do computador: foto real de casa com placas solares no telhado, no lado direito da tela,
  * se fundindo no branco à esquerda, onde fica o texto.
  */
 export function SolarBackdrop({ mascot }: { mascot: string }) {
@@ -50,18 +50,16 @@ export function SolarBackdrop({ mascot }: { mascot: string }) {
       <img
         src={fundo}
         alt=""
-        className="h-full w-full select-none object-cover object-[center_62%] brightness-[1.08] saturate-[1.1]"
+        className="h-full w-full select-none object-cover object-[38%_center] saturate-[1.08]"
         style={{ maskImage: fadeLeft, WebkitMaskImage: fadeLeft }}
         draggable={false}
       />
-      {/* névoa clara no alto, para o céu ficar leve como na arte */}
-      <div className="absolute inset-x-0 top-0 h-[45%] bg-gradient-to-b from-white/55 to-transparent" />
     </div>
   );
 }
 
 /**
- * Mascote em frente ao cenário real: placas solares ao fundo e o inversor
+ * Mascote em frente ao cenário real: casa com placas solares no telhado ao fundo e o inversor
  * GoodWe ao lado, atrás do boneco. Sem animação: tudo aparece junto.
  * Some em telas muito baixas para manter tudo em uma tela.
  */
@@ -80,7 +78,7 @@ export function MascotScene({ src, alt, width, height }: MascotSceneProps) {
         src={fundo}
         alt=""
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 bottom-0 top-[12%] h-[88%] w-full select-none object-cover object-[center_58%] brightness-[1.08] saturate-[1.1] lg:hidden"
+        className="pointer-events-none absolute inset-x-0 bottom-0 top-[12%] h-[88%] w-full select-none object-cover object-[48%_center] saturate-[1.08] lg:hidden"
         style={{ maskImage: fadeTop, WebkitMaskImage: fadeTop }}
         draggable={false}
       />
