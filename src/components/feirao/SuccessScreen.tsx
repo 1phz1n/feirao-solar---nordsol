@@ -52,7 +52,6 @@ export function SuccessScreen() {
           alt="Consultor NordSol comemorando seu cadastro"
           width={1023}
           height={1523}
-          imgClassName="zoom-in-95"
         />
       </main>
     </CampaignLayout>
