@@ -91,7 +91,7 @@ export function ContactFields({ answers, errors, onChange, onBlur }: ContactFiel
             >
               <SelectValue placeholder="Selecione" />
             </SelectTrigger>
-            <SelectContent className="max-h-72 rounded-lg border-white/10 bg-[#1b1e25] text-white">
+            <SelectContent className="max-h-72 rounded-lg border-white/10 bg-[#072a50] text-white">
               {UFS.map((uf) => (
                 <SelectItem key={uf} value={uf} className="rounded-md py-2 text-[15px] focus:bg-sun/20 focus:text-white">
                   {uf}

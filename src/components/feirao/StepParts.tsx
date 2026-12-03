@@ -56,7 +56,7 @@ export function StepActions({ onBack, nextLabel, ready, nextType = "button", onN
       <Button
         type={nextType}
         onClick={onNext}
-        className={cn(actionBase, ready ? ctaClass : "bg-sun/30 text-white/60 hover:bg-sun/30")}
+        className={cn(actionBase, ready ? ctaClass : "bg-white/10 text-white/45 hover:bg-white/10")}
       >
         {nextLabel}
       </Button>

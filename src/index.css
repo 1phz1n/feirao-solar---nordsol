@@ -4,24 +4,24 @@
 
 @layer base {
   :root {
-    --background: 225 18% 5%;          /* #0b0c10 */
+    --background: 212 92% 9%;          /* #011a30 azul-marinho profundo */
     --foreground: 0 0% 100%;
-    --card: 225 14% 10%;               /* #16181e */
+    --card: 212 80% 13%;
     --card-foreground: 0 0% 100%;
-    --popover: 225 14% 12%;
+    --popover: 212 76% 16%;
     --popover-foreground: 0 0% 100%;
     --primary: 20 78% 52%;             /* #e46523 */
     --primary-foreground: 0 0% 100%;
-    --secondary: 225 12% 16%;
+    --secondary: 212 60% 18%;
     --secondary-foreground: 0 0% 100%;
-    --muted: 225 12% 16%;
-    --muted-foreground: 225 8% 65%;
+    --muted: 212 60% 18%;
+    --muted-foreground: 212 30% 75%;
     --accent: 20 60% 18%;              /* realce laranja escuro (itens do select) */
     --accent-foreground: 0 0% 100%;
     --destructive: 0 85% 64%;
     --destructive-foreground: 0 0% 100%;
-    --border: 225 10% 20%;
-    --input: 225 10% 24%;
+    --border: 212 45% 24%;
+    --input: 212 45% 28%;
     --ring: 20 78% 52%;
     --radius: 0.5rem;
   }
@@ -32,35 +32,30 @@
 }
 
 @layer utilities {
-  /* Fundo das telas: preto com brilho laranja e arcos da campanha */
+  /* Fundo das telas: azul-marinho profundo com cantos de luz laranja e azul (mesmo fundo da logo) */
   .landing-bg {
     background:
-      radial-gradient(120% 60% at 0% 100%, rgba(228, 101, 35, 0.16), transparent 60%),
-      linear-gradient(180deg, #0f1116 0%, #08090c 100%);
+      radial-gradient(70% 55% at 50% 38%, rgba(20, 95, 180, 0.28), transparent 70%),
+      radial-gradient(120% 90% at 55% 40%, #06305c 0%, #032449 45%, #01152b 100%);
   }
   .landing-bg::before,
   .landing-bg::after {
     content: "";
     position: absolute;
-    border-radius: 9999px;
     pointer-events: none;
     z-index: 1;
+    width: clamp(220px, 58vw, 520px);
+    aspect-ratio: 600 / 420;
+    background: url("./assets/canto-luz.svg") no-repeat 0 0 / 100% 100%;
   }
-  .landing-bg::before {          /* arco superior direito */
-    width: 300px; height: 300px;
-    right: -240px; top: -150px;
-    background: #14294b;
-    box-shadow: 0 0 0 4px rgba(242, 132, 63, 0.95), 0 0 46px 10px rgba(228, 101, 35, 0.45);
+  .landing-bg::before {          /* canto de luz superior direito */
+    top: 0; right: 0;
+    transform: scaleX(-1);
+    width: clamp(170px, 46vw, 440px);
   }
-  .landing-bg::after {           /* arco fino à esquerda */
-    width: 520px; height: 1100px;
-    left: -490px; top: 22%;
-    border: 3px solid rgba(242, 132, 63, 0.75);
-    box-shadow: 0 0 22px rgba(228, 101, 35, 0.35);
-  }
-  @media (min-width: 1024px) {
-    .landing-bg::before { width: 520px; height: 520px; right: -400px; top: -280px; }
-    .landing-bg::after { left: -470px; top: 30%; }
+  .landing-bg::after {           /* canto de luz inferior esquerdo */
+    bottom: 0; left: 0;
+    transform: scaleY(-1);
   }
 
   .text-sun-gradient {

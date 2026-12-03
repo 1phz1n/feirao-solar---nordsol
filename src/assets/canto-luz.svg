@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <defs>
+    <radialGradient id="laranja" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(0 0) scale(520 360)">
+      <stop offset="0" stop-color="#ffa53a"/>
+      <stop offset="0.45" stop-color="#f26b0f" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#c24a05" stop-opacity="0.05"/>
+    </radialGradient>
+    <filter id="brilho" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="brilho2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="4"/></filter>
+  </defs>
+  <!-- área laranja do canto -->
+  <path d="M0 0H560C430 34 230 120 0 318Z" fill="url(#laranja)" opacity="0.95"/>
+  <!-- faixa escura logo depois da curva -->
+  <path d="M0 318C230 120 430 34 560 0H600C470 44 250 150 0 372Z" fill="#021a33" opacity="0.55"/>
+  <!-- linha de luz laranja -->
+  <path d="M0 318C230 120 430 34 560 0" fill="none" stroke="#ff7a12" stroke-width="16" filter="url(#brilho)" opacity="0.9"/>
+  <path d="M0 318C230 120 430 34 560 0" fill="none" stroke="#ffd18a" stroke-width="3"/>
+  <!-- linha de luz azul -->
+  <path d="M0 404C250 170 460 60 600 26" fill="none" stroke="#1d7dff" stroke-width="12" filter="url(#brilho)" opacity="0.75"/>
+  <path d="M0 404C250 170 460 60 600 26" fill="none" stroke="#7cc0ff" stroke-width="2" filter="url(#brilho2)"/>
+</svg>

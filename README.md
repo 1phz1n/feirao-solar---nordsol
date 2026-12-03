@@ -39,8 +39,9 @@ src/
 
 ## Identidade visual
 - Fonte **Barlow** (a mesma do site nordsolabc.netlify.app).
-- Tema preto em todas as telas: fundo `#0b0c10`, textos em branco, laranja `#e46523` nos destaques e botões,
-  arco azul-marinho `#14294b` com borda laranja no canto; formulário em cartão escuro.
+- Fundo azul-marinho profundo em todas as telas (o mesmo da logo da campanha), com cantos de luz laranja e azul
+  (`src/assets/canto-luz.svg`); textos em branco, laranja `#e46523` nos destaques e botões; formulário em cartão azul escuro.
+- Título da abertura: arte "Feirão Online NordSol" (`titulo-feirao.webp`), com o fundo removido para se fundir na página.
 - Logo NordSol Feirão Online (`logo-feirao-online.png`), branca com fundo transparente, sempre no canto superior esquerdo.
 - A abertura ocupa exatamente uma tela (`100svh`), sem rolagem; os tamanhos se ajustam à altura do aparelho
   e o mascote ocupa o espaço que sobra (some apenas em telas muito baixas).
