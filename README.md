@@ -41,7 +41,7 @@ src/
 - Fonte **Barlow** (a mesma do site nordsolabc.netlify.app).
 - Tema preto em todas as telas: fundo `#0b0c10`, textos em branco, laranja `#e46523` nos destaques e botões,
   arco azul-marinho `#14294b` com borda laranja no canto; formulário em cartão escuro.
-- Logo em versão para fundo escuro (`logo-nordsol-escuro.png`: "NORD" em branco, "SOL" e sol em laranja).
+- Logo NordSol Feirão Online (`logo-feirao-online.png`), branca com fundo transparente, sempre no canto superior esquerdo.
 - A abertura ocupa exatamente uma tela (`100svh`), sem rolagem; os tamanhos se ajustam à altura do aparelho
   e o mascote ocupa o espaço que sobra (some apenas em telas muito baixas).
 - Logo sempre no canto superior esquerdo.

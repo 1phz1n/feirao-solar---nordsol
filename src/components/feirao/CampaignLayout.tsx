@@ -28,7 +28,7 @@ export function CampaignLayout({ children, fit = "page", className, backdrop }: 
     >
       {backdrop}
       <header className="relative z-10 shrink-0 px-5 pt-4 sm:px-8 sm:pt-6 lg:px-12">
-        <Logo className="h-8 sm:h-9 lg:h-10" />
+        <Logo className="h-9 sm:h-10 lg:h-12" />
       </header>
       {children}
     </div>
