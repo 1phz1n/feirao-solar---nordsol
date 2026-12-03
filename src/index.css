@@ -51,7 +51,7 @@
   .landing-bg::before {          /* canto de luz superior direito */
     top: 0; right: 0;
     transform: scaleX(-1);
-    width: clamp(170px, 46vw, 440px);
+    width: clamp(140px, 36vw, 440px);
   }
   .landing-bg::after {           /* canto de luz inferior esquerdo */
     bottom: 0; left: 0;

@@ -42,14 +42,12 @@ src/
 - Fundo azul-marinho profundo em todas as telas (o mesmo da logo da campanha), com cantos de luz laranja e azul
   (`src/assets/canto-luz.svg`); textos em branco, laranja `#e46523` nos destaques e botões; formulário em cartão azul escuro.
 - Título da abertura: arte "Feirão Online NordSol" (`titulo-feirao.webp`), com o fundo removido para se fundir na página.
-- Logo NordSol Feirão Online (`logo-feirao-online.png`), branca com fundo transparente, sempre no canto superior esquerdo.
 - A abertura ocupa exatamente uma tela (`100svh`), sem rolagem; os tamanhos se ajustam à altura do aparelho
   e o mascote ocupa o espaço que sobra (some apenas em telas muito baixas).
 - Logo sempre no canto superior esquerdo.
 - Cores em `tailwind.config.ts` (`ink`, `navy`, `sun`) e `src/index.css`.
 
 ## Imagens
-- `src/assets/logo-nordsol.png`: logo oficial NordSol.
 - `src/assets/mascote-nordsol.webp`: mascote apontando (abertura), fundo transparente.
 - `src/assets/mascote-feliz.webp`: mascote comemorando (liberação do Grupo VIP), fundo transparente.
 - `src/assets/fundo-solar.webp`: foto de telhado de telha com placas solares (enviada pelo cliente), ao fundo do mascote, se fundindo no preto com degradê suave.

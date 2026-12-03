@@ -22,7 +22,7 @@ export function Landing({ onStart }: LandingProps) {
               alt="Feirão Online NordSol"
               width={1050}
               height={300}
-              className="mx-auto h-auto w-[min(96vw,54svh)] select-none lg:w-[min(44vw,76svh)]"
+              className="mx-auto h-auto w-[min(96vw,58svh)] select-none drop-shadow-[0_4px_14px_rgba(1,14,30,0.65)] lg:w-[min(46vw,80svh)]"
               draggable={false}
             />
           </h1>

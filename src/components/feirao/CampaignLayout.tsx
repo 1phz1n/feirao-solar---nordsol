@@ -1,7 +1,6 @@
 import type { ReactNode } from "react";
 
 import { cn } from "@/lib/utils";
-import { Logo } from "./Logo";
 
 /** Botão principal da campanha (mesmo acabamento em todas as telas). */
 export const ctaClass =
@@ -16,7 +15,7 @@ type CampaignLayoutProps = {
   backdrop?: ReactNode;
 };
 
-/** Fundo claro com arcos, logo sempre no canto superior esquerdo. */
+/** Fundo da campanha (azul-marinho com cantos de luz). */
 export function CampaignLayout({ children, fit = "page", className, backdrop }: CampaignLayoutProps) {
   return (
     <div
@@ -27,9 +26,8 @@ export function CampaignLayout({ children, fit = "page", className, backdrop }: 
       )}
     >
       {backdrop}
-      <header className="relative z-10 shrink-0 px-5 pt-4 sm:px-8 sm:pt-6 lg:px-12">
-        <Logo className="h-9 sm:h-10 lg:h-12" />
-      </header>
+      {/* respiro no topo (a logo da campanha fica no título da abertura) */}
+      <div aria-hidden="true" className="h-4 shrink-0 sm:h-6" />
       {children}
     </div>
   );
