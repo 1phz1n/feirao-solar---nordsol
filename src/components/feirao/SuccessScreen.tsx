@@ -4,6 +4,7 @@ import { WHATSAPP_GROUP_URL } from "@/config";
 import { cn } from "@/lib/utils";
 import { CampaignLayout, ctaClass } from "./CampaignLayout";
 import { Swoosh } from "./Landing";
+import { MascotScene } from "./MascotScene";
 
 /** Liberação do Grupo VIP: mesma composição da abertura, cabe em uma tela. */
 export function SuccessScreen() {
@@ -46,16 +47,13 @@ export function SuccessScreen() {
           </p>
         </section>
 
-        <div className="relative mt-[2svh] flex min-h-0 flex-1 justify-center [@media(max-height:620px)]:hidden lg:mt-0 lg:items-end lg:justify-end">
-          <img
-            src={mascoteFeliz}
-            alt="Consultor NordSol comemorando seu cadastro"
-            width={1023}
-            height={1523}
-            className="h-full w-auto max-w-full select-none object-contain object-bottom animate-in fade-in-0 zoom-in-95 slide-in-from-bottom-4 duration-700 lg:h-[88svh]"
-            draggable={false}
-          />
-        </div>
+        <MascotScene
+          src={mascoteFeliz}
+          alt="Consultor NordSol comemorando seu cadastro"
+          width={1023}
+          height={1523}
+          imgClassName="zoom-in-95"
+        />
       </main>
     </CampaignLayout>
   );

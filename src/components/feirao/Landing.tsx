@@ -2,6 +2,7 @@ import mascote from "@/assets/mascote-nordsol.webp";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { CampaignLayout, ctaClass } from "./CampaignLayout";
+import { MascotScene } from "./MascotScene";
 
 type LandingProps = { onStart: () => void };
 
@@ -43,17 +44,8 @@ export function Landing({ onStart }: LandingProps) {
           </Button>
         </section>
 
-        {/* Mascote: ocupa o espaço que sobra; some em telas muito baixas */}
-        <div className="relative mt-[2svh] flex min-h-0 flex-1 justify-center [@media(max-height:620px)]:hidden lg:mt-0 lg:items-end lg:justify-end">
-          <img
-            src={mascote}
-            alt="Consultor NordSol apontando para você"
-            width={1024}
-            height={1533}
-            className="h-full w-auto max-w-full select-none object-contain object-bottom animate-in fade-in-0 slide-in-from-bottom-4 duration-700 lg:h-[88svh]"
-            draggable={false}
-          />
-        </div>
+        {/* Mascote com placas solares e inversor ao fundo; some em telas muito baixas */}
+        <MascotScene src={mascote} alt="Consultor NordSol apontando para você" width={1024} height={1533} />
       </main>
     </CampaignLayout>
   );

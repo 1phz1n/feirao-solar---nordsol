@@ -50,3 +50,6 @@ src/
 - `src/assets/logo-nordsol.png`: logo oficial NordSol.
 - `src/assets/mascote-nordsol.webp`: mascote apontando (abertura), fundo transparente.
 - `src/assets/mascote-feliz.webp`: mascote comemorando (liberação do Grupo VIP), fundo transparente.
+- `src/assets/placas-solares.webp`: foto real de placas solares (Unsplash), em arco atrás do mascote.
+- `src/assets/inversor-goodwe.webp`: foto oficial do inversor GoodWe XS G3 (site da GoodWe), fundo transparente.
+- O cenário (placas + inversor) fica em `src/components/feirao/MascotScene.tsx`, usado na abertura e na tela do Grupo VIP.
