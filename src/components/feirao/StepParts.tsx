@@ -2,10 +2,11 @@ import type { ReactNode } from "react";
 
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import { ctaClass } from "./CampaignLayout";
 
 export function StepTitle({ children, id }: { children: ReactNode; id?: string }) {
   return (
-    <h1 id={id} className="mb-5 mt-7 text-center text-lg font-bold uppercase tracking-[0.06em] text-ink sm:mt-8 sm:text-xl">
+    <h1 id={id} className="mb-5 mt-7 text-center text-xl font-extrabold uppercase tracking-[0.02em] text-navy sm:mt-8 sm:text-[22px]">
       {children}
     </h1>
   );
@@ -22,9 +23,9 @@ export function FieldError({ id, message }: { id?: string; message?: string }) {
 
 export function LgpdNotice() {
   return (
-    <p className="mt-6 border-t border-ink-line pt-4 text-[13px] leading-relaxed text-ink-soft">
+    <p className="mt-6 border-t border-[#efe4da] pt-4 text-[13px] leading-relaxed text-navy/65">
       Seus dados estão protegidos pela{" "}
-      <strong className="font-semibold text-ink">Lei Geral de Proteção de Dados (LGPD)</strong>. Utilizamos suas
+      <strong className="font-semibold text-navy">Lei Geral de Proteção de Dados (LGPD)</strong>. Utilizamos suas
       informações exclusivamente para o atendimento da sua solicitação.
     </p>
   );
@@ -39,7 +40,7 @@ type StepActionsProps = {
   onNext?: () => void;
 };
 
-const actionBase = "h-12 rounded-lg text-sm font-semibold uppercase tracking-[0.08em] transition-colors";
+const actionBase = "h-12 rounded-xl text-sm font-bold uppercase tracking-[0.06em] transition-colors";
 
 export function StepActions({ onBack, nextLabel, ready, nextType = "button", onNext }: StepActionsProps) {
   return (
@@ -48,14 +49,14 @@ export function StepActions({ onBack, nextLabel, ready, nextType = "button", onN
         type="button"
         variant="outline"
         onClick={onBack}
-        className={cn(actionBase, "border-ink-line bg-white text-ink hover:border-ink-mute hover:bg-white hover:text-ink")}
+        className={cn(actionBase, "border-[#e6ddd4] bg-white text-navy hover:border-navy/40 hover:bg-white hover:text-navy")}
       >
         Voltar
       </Button>
       <Button
         type={nextType}
         onClick={onNext}
-        className={cn(actionBase, "text-white", ready ? "bg-sun hover:bg-sun-dark" : "bg-sun-soft hover:bg-sun-soft")}
+        className={cn(actionBase, ready ? ctaClass : "bg-[#f4c3a3] text-white hover:bg-[#f4c3a3]")}
       >
         {nextLabel}
       </Button>

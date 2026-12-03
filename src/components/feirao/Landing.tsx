@@ -1,6 +1,7 @@
 import mascote from "@/assets/mascote-nordsol.webp";
 import { Button } from "@/components/ui/button";
-import { Logo } from "./Logo";
+import { cn } from "@/lib/utils";
+import { CampaignLayout, ctaClass } from "./CampaignLayout";
 
 type LandingProps = { onStart: () => void };
 
@@ -10,11 +11,7 @@ type LandingProps = { onStart: () => void };
  */
 export function Landing({ onStart }: LandingProps) {
   return (
-    <div className="landing-bg relative flex h-svh min-h-[460px] flex-col overflow-hidden">
-      <header className="relative z-10 shrink-0 px-5 pt-4 sm:px-8 sm:pt-6 lg:px-12">
-        <Logo className="h-8 sm:h-9 lg:h-10" />
-      </header>
-
+    <CampaignLayout fit="screen">
       <main className="relative z-10 flex min-h-0 flex-1 flex-col lg:mx-auto lg:grid lg:w-full lg:max-w-6xl lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-6 lg:px-12">
         <section className="flex shrink-0 flex-col items-center px-5 pt-[2.5svh] text-center animate-in fade-in-0 slide-in-from-bottom-2 duration-500 sm:px-8 lg:justify-center lg:pb-[6svh] lg:pt-0">
           <h1 className="font-extrabold uppercase leading-[0.86] tracking-[-0.01em]">
@@ -30,14 +27,7 @@ export function Landing({ onStart }: LandingProps) {
             <span className="text-sun">começa aqui.</span>
           </h2>
 
-          <svg
-            viewBox="0 0 300 16"
-            preserveAspectRatio="none"
-            aria-hidden="true"
-            className="mt-[0.6svh] h-[1.6svh] w-[min(64vw,36svh)] lg:w-[min(26vw,40svh)]"
-          >
-            <path d="M3 14C80 4 200 0 297 7" fill="none" stroke="#e46523" strokeWidth="3.5" strokeLinecap="round" />
-          </svg>
+          <Swoosh className="mt-[0.6svh] w-[min(64vw,36svh)] lg:w-[min(26vw,40svh)]" />
 
           <p className="mt-[1.8svh] max-w-[30ch] text-[min(4.6vw,2.4svh)] leading-[1.38] text-navy/85 lg:max-w-[36ch] lg:text-[min(1.6vw,2.6svh)]">
             Preencha suas informações em apenas{" "}
@@ -47,7 +37,7 @@ export function Landing({ onStart }: LandingProps) {
 
           <Button
             onClick={onStart}
-            className="mt-[2.8svh] h-[min(60px,7.4svh)] w-full max-w-[420px] rounded-xl bg-gradient-to-b from-[#f2843f] to-sun text-[min(5vw,2.6svh)] font-bold uppercase tracking-[0.04em] text-white shadow-[0_10px_24px_-10px_rgba(228,101,35,0.75)] hover:from-sun hover:to-sun-dark lg:text-lg"
+            className={cn(ctaClass, "mt-[2.8svh] h-[min(60px,7.4svh)] w-full max-w-[420px] text-[min(5vw,2.6svh)] lg:text-lg")}
           >
             Quero participar
           </Button>
@@ -65,6 +55,15 @@ export function Landing({ onStart }: LandingProps) {
           />
         </div>
       </main>
-    </div>
+    </CampaignLayout>
+  );
+}
+
+/** Traço laranja sob os títulos da campanha. */
+export function Swoosh({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 300 16" preserveAspectRatio="none" aria-hidden="true" className={cn("h-[1.6svh] min-h-2", className)}>
+      <path d="M3 14C80 4 200 0 297 7" fill="none" stroke="#e46523" strokeWidth="3.5" strokeLinecap="round" />
+    </svg>
   );
 }

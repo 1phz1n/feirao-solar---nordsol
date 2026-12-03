@@ -86,13 +86,7 @@ const Index = () => {
   }
 
   if (view === "success") {
-    return (
-      <FormShell>
-        <div className="animate-in fade-in-0 slide-in-from-bottom-2 duration-300">
-          <SuccessScreen />
-        </div>
-      </FormShell>
-    );
+    return <SuccessScreen />;
   }
 
   const contactReady = Object.keys(validateContact(answers)).length === 0;
@@ -125,7 +119,7 @@ const Index = () => {
         {step === 1 && (
           <section aria-labelledby="titulo-projeto">
             <StepTitle id="titulo-projeto">Informações do projeto</StepTitle>
-            <p id="pergunta-telhado" className="mb-2.5 text-[15px] font-medium text-ink-soft">
+            <p id="pergunta-telhado" className="mb-2.5 text-[15px] font-semibold text-navy/80">
               Tipo de telhado
             </p>
             <OptionGroup
@@ -145,7 +139,7 @@ const Index = () => {
         {step === 2 && (
           <form onSubmit={submit} noValidate aria-labelledby="titulo-contato">
             <StepTitle id="titulo-contato">Informações de contato</StepTitle>
-            <p className="-mt-3 mb-5 text-center text-[13px] text-ink-mute">Todos os campos são obrigatórios.</p>
+            <p className="-mt-3 mb-5 text-center text-[13px] text-navy/55">Todos os campos são obrigatórios.</p>
             <ContactFields answers={answers} errors={contactErrors} onChange={update} onBlur={blurField} />
             <LgpdNotice />
             <StepActions onBack={goBack} nextLabel="Enviar agora" nextType="submit" ready={contactReady} />

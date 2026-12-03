@@ -13,12 +13,12 @@ type ContactFieldsProps = {
 };
 
 const fieldBase =
-  "h-12 rounded-lg border-ink-line bg-white px-3.5 text-base text-ink shadow-none transition-[border-color,box-shadow] placeholder:text-ink-mute/70 hover:border-ink-mute focus-visible:border-ink focus-visible:ring-2 focus-visible:ring-ink/10 focus-visible:ring-offset-0 md:text-base";
+  "h-12 rounded-xl border-[#e6ddd4] bg-white px-3.5 text-base text-navy shadow-none transition-[border-color,box-shadow] placeholder:text-ink-mute/70 hover:border-navy/40 focus-visible:border-sun focus-visible:ring-2 focus-visible:ring-sun/15 focus-visible:ring-offset-0 md:text-base";
 const fieldInvalid = "border-destructive/70 hover:border-destructive focus-visible:border-destructive focus-visible:ring-destructive/10";
 
 function FieldLabel({ htmlFor, children }: { htmlFor: string; children: string }) {
   return (
-    <Label htmlFor={htmlFor} className="mb-1.5 block text-[13px] font-semibold text-ink">
+    <Label htmlFor={htmlFor} className="mb-1.5 block text-[13px] font-semibold text-navy">
       {children}
     </Label>
   );
@@ -85,7 +85,7 @@ export function ContactFields({ answers, errors, onChange, onBlur }: ContactFiel
               aria-describedby={describe("uf")}
               className={cn(
                 fieldBase,
-                "focus:border-ink focus:ring-2 focus:ring-ink/10 focus:ring-offset-0 data-[placeholder]:text-ink-mute/70 [&>svg]:text-ink-soft [&>svg]:opacity-100",
+                "focus:border-sun focus:ring-2 focus:ring-sun/15 focus:ring-offset-0 data-[placeholder]:text-ink-mute/70 [&>svg]:text-ink-soft [&>svg]:opacity-100",
                 errors.uf && fieldInvalid,
               )}
             >

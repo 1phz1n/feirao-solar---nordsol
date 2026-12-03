@@ -20,7 +20,7 @@ export const WHATSAPP_GROUP_URL = "https://chat.whatsapp.com/SEU-CODIGO-DE-CONVI
 ## Fluxo
 1. Landing page → **QUERO PARTICIPAR**
 2. Etapa 1 · Fatura (33%) → Etapa 2 · Projeto (66%) → Etapa 3 · Contato (100%)
-3. Confirmação → **LIBERAR MEU ACESSO AO GRUPO VIP** (abre o WhatsApp)
+3. Liberação do Grupo VIP, com o mascote comemorando → **LIBERAR MEU ACESSO AO GRUPO VIP** (abre o WhatsApp)
 
 As respostas ficam em `useState` (`src/pages/Index.tsx`); VOLTAR não apaga nada.
 A confirmação representa apenas a conclusão local do formulário: nenhum dado é enviado.
@@ -31,7 +31,7 @@ src/
   config.ts                  link do Grupo VIP
   lib/form.ts                opções, UFs, máscara de telefone e validações
   pages/Index.tsx            estado e navegação entre as telas
-  components/feirao/         Landing, FormShell, StepProgress, OptionGroup,
+  components/feirao/         CampaignLayout (fundo, logo e botão padrão), Landing, FormShell, StepProgress, OptionGroup,
                              ContactFields, StepParts (título, LGPD, botões), SuccessScreen
   components/ui/             shadcn/ui: button, input, label, select
   assets/                    logo oficial e foto da landing
@@ -48,4 +48,5 @@ src/
 
 ## Imagens
 - `src/assets/logo-nordsol.png`: logo oficial NordSol.
-- `src/assets/mascote-nordsol.webp`: mascote da campanha com fundo transparente.
+- `src/assets/mascote-nordsol.webp`: mascote apontando (abertura), fundo transparente.
+- `src/assets/mascote-feliz.webp`: mascote comemorando (liberação do Grupo VIP), fundo transparente.
