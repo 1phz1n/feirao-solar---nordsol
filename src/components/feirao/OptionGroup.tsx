@@ -60,13 +60,13 @@ export function OptionGroup({ options, value, onChange, labelledBy, describedBy,
             onClick={() => onChange(option)}
             onKeyDown={(e) => onKeyDown(e, i)}
             className={cn(
-              "flex min-h-[52px] items-center justify-center rounded-xl border bg-white px-3 py-2.5 text-center text-[15px] font-semibold leading-snug text-navy transition-[background-color,border-color,box-shadow] duration-150 sm:min-h-14 sm:text-base",
-              "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2",
+              "flex min-h-[52px] items-center justify-center rounded-xl border bg-white/[0.03] px-3 py-2.5 text-center text-[15px] font-semibold leading-snug text-white transition-[background-color,border-color,box-shadow] duration-150 sm:min-h-14 sm:text-base",
+              "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sun focus-visible:ring-offset-2 focus-visible:ring-offset-[#14161c]",
               selected
-                ? "border-sun bg-[#fdf0e6] shadow-[inset_0_0_0_1px_#e46523]"
+                ? "border-sun bg-sun/15 shadow-[inset_0_0_0_1px_#e46523]"
                 : invalid
                   ? "border-destructive/60 hover:border-destructive"
-                  : "border-[#e6ddd4] hover:border-navy/40",
+                  : "border-white/15 hover:border-white/35",
             )}
           >
             <OptionLabel text={option} />

@@ -1,7 +1,7 @@
-import logo from "@/assets/logo-nordsol.png";
+import logo from "@/assets/logo-nordsol-escuro.png";
 import { cn } from "@/lib/utils";
 
-/** Logo oficial — somente a altura é definida; a largura acompanha a proporção original. */
+/** Logo oficial (versão para fundo escuro: "NORD" em branco) — somente a altura é definida; a largura acompanha a proporção original. */
 export function Logo({ className }: { className?: string }) {
   return (
     <img

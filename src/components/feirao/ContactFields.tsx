@@ -13,12 +13,12 @@ type ContactFieldsProps = {
 };
 
 const fieldBase =
-  "h-12 rounded-xl border-[#e6ddd4] bg-white px-3.5 text-base text-navy shadow-none transition-[border-color,box-shadow] placeholder:text-ink-mute/70 hover:border-navy/40 focus-visible:border-sun focus-visible:ring-2 focus-visible:ring-sun/15 focus-visible:ring-offset-0 md:text-base";
+  "h-12 rounded-xl border-white/15 bg-white/[0.04] px-3.5 text-base text-white shadow-none transition-[border-color,box-shadow] placeholder:text-white/35 hover:border-white/35 focus-visible:border-sun focus-visible:ring-2 focus-visible:ring-sun/25 focus-visible:ring-offset-0 md:text-base";
 const fieldInvalid = "border-destructive/70 hover:border-destructive focus-visible:border-destructive focus-visible:ring-destructive/10";
 
 function FieldLabel({ htmlFor, children }: { htmlFor: string; children: string }) {
   return (
-    <Label htmlFor={htmlFor} className="mb-1.5 block text-[13px] font-semibold text-navy">
+    <Label htmlFor={htmlFor} className="mb-1.5 block text-[13px] font-semibold text-white/90">
       {children}
     </Label>
   );
@@ -85,15 +85,15 @@ export function ContactFields({ answers, errors, onChange, onBlur }: ContactFiel
               aria-describedby={describe("uf")}
               className={cn(
                 fieldBase,
-                "focus:border-sun focus:ring-2 focus:ring-sun/15 focus:ring-offset-0 data-[placeholder]:text-ink-mute/70 [&>svg]:text-ink-soft [&>svg]:opacity-100",
+                "focus:border-sun focus:ring-2 focus:ring-sun/25 focus:ring-offset-0 data-[placeholder]:text-white/35 [&>svg]:text-white/60 [&>svg]:opacity-100",
                 errors.uf && fieldInvalid,
               )}
             >
               <SelectValue placeholder="Selecione" />
             </SelectTrigger>
-            <SelectContent className="max-h-72 rounded-lg">
+            <SelectContent className="max-h-72 rounded-lg border-white/10 bg-[#1b1e25] text-white">
               {UFS.map((uf) => (
-                <SelectItem key={uf} value={uf} className="rounded-md py-2 text-[15px]">
+                <SelectItem key={uf} value={uf} className="rounded-md py-2 text-[15px] focus:bg-sun/20 focus:text-white">
                   {uf}
                 </SelectItem>
               ))}

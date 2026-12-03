@@ -4,24 +4,24 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 217 58% 19%;         /* #14294b */
-    --card: 0 0% 100%;
-    --card-foreground: 217 58% 19%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 217 58% 19%;
+    --background: 225 18% 5%;          /* #0b0c10 */
+    --foreground: 0 0% 100%;
+    --card: 225 14% 10%;               /* #16181e */
+    --card-foreground: 0 0% 100%;
+    --popover: 225 14% 12%;
+    --popover-foreground: 0 0% 100%;
     --primary: 20 78% 52%;             /* #e46523 */
     --primary-foreground: 0 0% 100%;
-    --secondary: 0 0% 94%;             /* #f0f0f0 */
-    --secondary-foreground: 252 5% 19%;
-    --muted: 0 0% 94%;
-    --muted-foreground: 250 4% 39%;    /* #5f5e66 */
-    --accent: 0 0% 94%;
-    --accent-foreground: 252 5% 19%;
-    --destructive: 0 72% 46%;
+    --secondary: 225 12% 16%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 225 12% 16%;
+    --muted-foreground: 225 8% 65%;
+    --accent: 20 60% 18%;              /* realce laranja escuro (itens do select) */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 85% 64%;
     --destructive-foreground: 0 0% 100%;
-    --border: 0 0% 89%;                /* #e2e2e2 */
-    --input: 0 0% 85%;
+    --border: 225 10% 20%;
+    --input: 225 10% 24%;
     --ring: 20 78% 52%;
     --radius: 0.5rem;
   }
@@ -32,11 +32,11 @@
 }
 
 @layer utilities {
-  /* Fundo da abertura: creme claro com arcos azul-marinho e laranja */
+  /* Fundo das telas: preto com brilho laranja e arcos da campanha */
   .landing-bg {
     background:
-      radial-gradient(120% 60% at 0% 100%, rgba(228, 101, 35, 0.10), transparent 60%),
-      linear-gradient(180deg, #ffffff 0%, #f7f2ed 100%);
+      radial-gradient(120% 60% at 0% 100%, rgba(228, 101, 35, 0.16), transparent 60%),
+      linear-gradient(180deg, #0f1116 0%, #08090c 100%);
   }
   .landing-bg::before,
   .landing-bg::after {
@@ -50,7 +50,7 @@
     width: 300px; height: 300px;
     right: -240px; top: -150px;
     background: #14294b;
-    box-shadow: 0 0 0 4px rgba(242, 132, 63, 0.9), 0 0 36px 8px rgba(228, 101, 35, 0.35);
+    box-shadow: 0 0 0 4px rgba(242, 132, 63, 0.95), 0 0 46px 10px rgba(228, 101, 35, 0.45);
   }
   .landing-bg::after {           /* arco fino à esquerda */
     width: 520px; height: 1100px;

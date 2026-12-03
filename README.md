@@ -39,8 +39,9 @@ src/
 
 ## Identidade visual
 - Fonte **Barlow** (a mesma do site nordsolabc.netlify.app).
-- Azul-marinho `#14294b` (textos e arco), laranja `#e46523` (destaques e botões),
-  fundo creme na abertura e cinza claro `#f0f0f0` nas etapas.
+- Tema preto em todas as telas: fundo `#0b0c10`, textos em branco, laranja `#e46523` nos destaques e botões,
+  arco azul-marinho `#14294b` com borda laranja no canto; formulário em cartão escuro.
+- Logo em versão para fundo escuro (`logo-nordsol-escuro.png`: "NORD" em branco, "SOL" e sol em laranja).
 - A abertura ocupa exatamente uma tela (`100svh`), sem rolagem; os tamanhos se ajustam à altura do aparelho
   e o mascote ocupa o espaço que sobra (some apenas em telas muito baixas).
 - Logo sempre no canto superior esquerdo.
@@ -50,7 +51,7 @@ src/
 - `src/assets/logo-nordsol.png`: logo oficial NordSol.
 - `src/assets/mascote-nordsol.webp`: mascote apontando (abertura), fundo transparente.
 - `src/assets/mascote-feliz.webp`: mascote comemorando (liberação do Grupo VIP), fundo transparente.
-- `src/assets/fundo-solar.webp`: foto real de casa com placas solares no telhado (Unsplash, Watt A Lot), ao fundo do mascote, se fundindo no branco.
+- `src/assets/fundo-solar.webp`: foto real de casa com placas solares no telhado (Unsplash, Watt A Lot), ao fundo do mascote, se fundindo no fundo preto.
 - `src/assets/inversor-goodwe.webp`: foto oficial do inversor GoodWe XS G3 (site da GoodWe), fundo transparente.
 - Títulos principais na fonte Exo 2 (Black Italic), mais quadrada; o restante em Barlow.
 - O cenário (foto + inversor) fica em `src/components/feirao/MascotScene.tsx`, usado na abertura e na tela do Grupo VIP.

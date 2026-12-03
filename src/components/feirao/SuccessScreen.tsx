@@ -16,7 +16,7 @@ export function SuccessScreen() {
           className="flex shrink-0 flex-col items-center px-5 pt-[3svh] text-center animate-in fade-in-0 slide-in-from-bottom-2 duration-500 sm:px-8 lg:justify-center lg:pb-[6svh] lg:pt-0"
         >
           <h1 id="sucesso-titulo" className="font-display font-black uppercase italic leading-[0.95] tracking-[-0.01em]">
-            <span className="block text-[min(13vw,6.6svh)] text-navy lg:text-[min(6.4vw,9.5svh)]">Cadastro</span>
+            <span className="block text-[min(13vw,6.6svh)] text-white lg:text-[min(6.4vw,9.5svh)]">Cadastro</span>
             <span className="text-sun-gradient block text-[min(13vw,6.6svh)] lg:text-[min(6.4vw,9.5svh)]">
               concluído!
             </span>
@@ -24,10 +24,10 @@ export function SuccessScreen() {
 
           <Swoosh className="mt-[1svh] w-[min(58vw,32svh)] lg:w-[min(24vw,36svh)]" />
 
-          <p className="mt-[2svh] max-w-[32ch] text-[min(4.6vw,2.4svh)] leading-[1.4] text-navy/85 lg:max-w-[38ch] lg:text-[min(1.6vw,2.6svh)]">
+          <p className="mt-[2svh] max-w-[32ch] text-[min(4.6vw,2.4svh)] leading-[1.4] text-white/80 lg:max-w-[38ch] lg:text-[min(1.6vw,2.6svh)]">
             Suas informações foram preenchidas com sucesso. Agora você está a{" "}
-            <mark className="whitespace-nowrap rounded-md bg-[#fde3c8] px-1.5 font-bold text-navy">um passo</mark> de
-            acessar o <strong className="font-bold text-navy">Grupo VIP</strong> do Feirão Online NordSol.
+            <mark className="whitespace-nowrap rounded-md bg-sun/20 px-1.5 font-bold text-white">um passo</mark> de
+            acessar o <strong className="font-bold text-white">Grupo VIP</strong> do Feirão Online NordSol.
           </p>
 
           <Button
@@ -42,7 +42,7 @@ export function SuccessScreen() {
             </a>
           </Button>
 
-          <p className="mt-[1.6svh] max-w-[36ch] text-[min(3.6vw,1.9svh)] leading-snug text-navy/60 lg:text-sm">
+          <p className="mt-[1.6svh] max-w-[36ch] text-[min(3.6vw,1.9svh)] leading-snug text-white/55 lg:text-sm">
             Entre no grupo para acompanhar as ofertas e condições especiais do Feirão.
           </p>
         </section>

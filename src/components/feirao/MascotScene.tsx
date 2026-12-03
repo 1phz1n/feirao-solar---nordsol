@@ -50,7 +50,7 @@ export function SolarBackdrop({ mascot }: { mascot: string }) {
       <img
         src={fundo}
         alt=""
-        className="h-full w-full select-none object-cover object-[38%_center] saturate-[1.08]"
+        className="h-full w-full select-none object-cover object-[38%_center] brightness-[0.9] saturate-[1.08]"
         style={{ maskImage: fadeLeft, WebkitMaskImage: fadeLeft }}
         draggable={false}
       />
@@ -78,7 +78,7 @@ export function MascotScene({ src, alt, width, height }: MascotSceneProps) {
         src={fundo}
         alt=""
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 bottom-0 top-[12%] h-[88%] w-full select-none object-cover object-[48%_center] saturate-[1.08] lg:hidden"
+        className="pointer-events-none absolute inset-x-0 bottom-0 top-[12%] h-[88%] w-full select-none object-cover object-[48%_center] brightness-[0.9] saturate-[1.08] lg:hidden"
         style={{ maskImage: fadeTop, WebkitMaskImage: fadeTop }}
         draggable={false}
       />
@@ -94,7 +94,7 @@ export function MascotScene({ src, alt, width, height }: MascotSceneProps) {
           aria-hidden="true"
           width={640}
           height={507}
-          className="absolute bottom-[3%] right-[-42%] w-[66%] select-none drop-shadow-[0_14px_18px_rgba(20,41,75,0.35)] lg:right-[-34%] lg:w-[58%]"
+          className="absolute bottom-[3%] right-[-42%] w-[66%] select-none drop-shadow-[0_14px_18px_rgba(0,0,0,0.55)] lg:right-[-34%] lg:w-[58%]"
           draggable={false}
         />
 
@@ -103,7 +103,7 @@ export function MascotScene({ src, alt, width, height }: MascotSceneProps) {
           alt={alt}
           width={width}
           height={height}
-          className="relative h-full w-full select-none object-contain object-bottom drop-shadow-[0_10px_30px_rgba(20,41,75,0.25)]"
+          className="relative h-full w-full select-none object-contain object-bottom drop-shadow-[0_10px_30px_rgba(0,0,0,0.5)]"
           draggable={false}
         />
       </div>

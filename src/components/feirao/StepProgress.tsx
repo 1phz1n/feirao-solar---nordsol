@@ -14,14 +14,14 @@ export function StepProgress({ current }: StepProgressProps) {
   return (
     <div>
       <div
-        className="h-1 w-full overflow-hidden rounded-full bg-[#f3ebe3]"
+        className="h-1 w-full overflow-hidden rounded-full bg-white/10"
         role="progressbar"
         aria-valuemin={0}
         aria-valuemax={100}
         aria-valuenow={percent}
         aria-label={`Progresso do cadastro: ${percent}%`}
       >
-        <div className="h-full rounded-full bg-gradient-to-r from-navy to-[#24406b] transition-[width] duration-500 ease-out" style={{ width: `${percent}%` }} />
+        <div className="h-full rounded-full bg-gradient-to-r from-sun to-[#f2843f] transition-[width] duration-500 ease-out" style={{ width: `${percent}%` }} />
       </div>
 
       <ol className="mt-2.5 grid grid-cols-3">
@@ -38,8 +38,8 @@ export function StepProgress({ current }: StepProgressProps) {
                 i === 1 && "text-center",
                 i === 2 && "text-right",
                 active && "text-sun",
-                done && "text-navy",
-                !active && !done && "text-navy/35",
+                done && "text-white",
+                !active && !done && "text-white/35",
               )}
             >
               {label}

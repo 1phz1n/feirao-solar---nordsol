@@ -6,7 +6,7 @@ import { ctaClass } from "./CampaignLayout";
 
 export function StepTitle({ children, id }: { children: ReactNode; id?: string }) {
   return (
-    <h1 id={id} className="mb-5 mt-7 text-center text-xl font-extrabold uppercase tracking-[0.02em] text-navy sm:mt-8 sm:text-[22px]">
+    <h1 id={id} className="mb-5 mt-7 text-center text-xl font-extrabold uppercase tracking-[0.02em] text-white sm:mt-8 sm:text-[22px]">
       {children}
     </h1>
   );
@@ -23,9 +23,9 @@ export function FieldError({ id, message }: { id?: string; message?: string }) {
 
 export function LgpdNotice() {
   return (
-    <p className="mt-6 border-t border-[#efe4da] pt-4 text-[13px] leading-relaxed text-navy/65">
+    <p className="mt-6 border-t border-white/10 pt-4 text-[13px] leading-relaxed text-white/55">
       Seus dados estão protegidos pela{" "}
-      <strong className="font-semibold text-navy">Lei Geral de Proteção de Dados (LGPD)</strong>. Utilizamos suas
+      <strong className="font-semibold text-white/90">Lei Geral de Proteção de Dados (LGPD)</strong>. Utilizamos suas
       informações exclusivamente para o atendimento da sua solicitação.
     </p>
   );
@@ -49,14 +49,14 @@ export function StepActions({ onBack, nextLabel, ready, nextType = "button", onN
         type="button"
         variant="outline"
         onClick={onBack}
-        className={cn(actionBase, "border-[#e6ddd4] bg-white text-navy hover:border-navy/40 hover:bg-white hover:text-navy")}
+        className={cn(actionBase, "border-white/20 bg-transparent text-white hover:border-white/40 hover:bg-white/5 hover:text-white")}
       >
         Voltar
       </Button>
       <Button
         type={nextType}
         onClick={onNext}
-        className={cn(actionBase, ready ? ctaClass : "bg-[#f4c3a3] text-white hover:bg-[#f4c3a3]")}
+        className={cn(actionBase, ready ? ctaClass : "bg-sun/30 text-white/60 hover:bg-sun/30")}
       >
         {nextLabel}
       </Button>
