@@ -12,10 +12,12 @@ type CampaignLayoutProps = {
   /** "screen": ocupa exatamente uma tela, sem rolagem. "page": cresce com o conteúdo. */
   fit?: "screen" | "page";
   className?: string;
+  /** Camada de fundo (foto), atrás dos arcos e do conteúdo. */
+  backdrop?: ReactNode;
 };
 
-/** Fundo creme com arcos, logo sempre no canto superior esquerdo. */
-export function CampaignLayout({ children, fit = "page", className }: CampaignLayoutProps) {
+/** Fundo claro com arcos, logo sempre no canto superior esquerdo. */
+export function CampaignLayout({ children, fit = "page", className, backdrop }: CampaignLayoutProps) {
   return (
     <div
       className={cn(
@@ -24,6 +26,7 @@ export function CampaignLayout({ children, fit = "page", className }: CampaignLa
         className,
       )}
     >
+      {backdrop}
       <header className="relative z-10 shrink-0 px-5 pt-4 sm:px-8 sm:pt-6 lg:px-12">
         <Logo className="h-8 sm:h-9 lg:h-10" />
       </header>

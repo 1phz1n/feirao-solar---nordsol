@@ -2,7 +2,7 @@ import mascote from "@/assets/mascote-nordsol.webp";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { CampaignLayout, ctaClass } from "./CampaignLayout";
-import { MascotScene } from "./MascotScene";
+import { MascotScene, SolarBackdrop } from "./MascotScene";
 
 type LandingProps = { onStart: () => void };
 
@@ -12,10 +12,10 @@ type LandingProps = { onStart: () => void };
  */
 export function Landing({ onStart }: LandingProps) {
   return (
-    <CampaignLayout fit="screen">
+    <CampaignLayout fit="screen" backdrop={<SolarBackdrop mascot={mascote} />}>
       <main className="relative z-10 flex min-h-0 flex-1 flex-col lg:mx-auto lg:grid lg:w-full lg:max-w-6xl lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-6 lg:px-12">
         <section className="flex shrink-0 flex-col items-center px-5 pt-[2.5svh] text-center animate-in fade-in-0 slide-in-from-bottom-2 duration-500 sm:px-8 lg:justify-center lg:pb-[6svh] lg:pt-0">
-          <h1 className="font-extrabold uppercase leading-[0.86] tracking-[-0.01em]">
+          <h1 className="font-display font-black uppercase italic leading-[0.92] tracking-[-0.01em]">
             <span className="block text-[min(15vw,7.6svh)] text-navy lg:text-[min(7.5vw,11svh)]">Feirão</span>
             <span className="text-sun-gradient block text-[min(22vw,11svh)] lg:text-[min(11vw,16svh)]">Online</span>
           </h1>

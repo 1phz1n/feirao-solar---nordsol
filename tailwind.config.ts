@@ -9,6 +9,7 @@ export default {
     container: { center: true, padding: "1.25rem", screens: { "2xl": "1280px" } },
     extend: {
       fontFamily: {
+        display: ["\"Exo 2\"", "Barlow", "sans-serif"],
         sans: ["Barlow", "ui-sans-serif", "system-ui", "sans-serif"],
       },
       colors: {

@@ -4,18 +4,18 @@ import { WHATSAPP_GROUP_URL } from "@/config";
 import { cn } from "@/lib/utils";
 import { CampaignLayout, ctaClass } from "./CampaignLayout";
 import { Swoosh } from "./Landing";
-import { MascotScene } from "./MascotScene";
+import { MascotScene, SolarBackdrop } from "./MascotScene";
 
 /** Liberação do Grupo VIP: mesma composição da abertura, cabe em uma tela. */
 export function SuccessScreen() {
   return (
-    <CampaignLayout fit="screen">
+    <CampaignLayout fit="screen" backdrop={<SolarBackdrop mascot={mascoteFeliz} />}>
       <main className="relative z-10 flex min-h-0 flex-1 flex-col lg:mx-auto lg:grid lg:w-full lg:max-w-6xl lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-6 lg:px-12">
         <section
           aria-labelledby="sucesso-titulo"
           className="flex shrink-0 flex-col items-center px-5 pt-[3svh] text-center animate-in fade-in-0 slide-in-from-bottom-2 duration-500 sm:px-8 lg:justify-center lg:pb-[6svh] lg:pt-0"
         >
-          <h1 id="sucesso-titulo" className="font-extrabold uppercase leading-[0.9] tracking-[-0.01em]">
+          <h1 id="sucesso-titulo" className="font-display font-black uppercase italic leading-[0.95] tracking-[-0.01em]">
             <span className="block text-[min(13vw,6.6svh)] text-navy lg:text-[min(6.4vw,9.5svh)]">Cadastro</span>
             <span className="text-sun-gradient block text-[min(13vw,6.6svh)] lg:text-[min(6.4vw,9.5svh)]">
               concluído!
