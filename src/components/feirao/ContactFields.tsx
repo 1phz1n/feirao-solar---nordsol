@@ -13,7 +13,7 @@ type ContactFieldsProps = {
 };
 
 const fieldBase =
-  "h-12 rounded-[2px] border-ink-line bg-white px-3.5 text-base text-ink shadow-none transition-[border-color,box-shadow] placeholder:text-ink-mute/70 hover:border-ink-mute focus-visible:border-ink focus-visible:ring-2 focus-visible:ring-ink/10 focus-visible:ring-offset-0 md:text-base";
+  "h-12 rounded-lg border-ink-line bg-white px-3.5 text-base text-ink shadow-none transition-[border-color,box-shadow] placeholder:text-ink-mute/70 hover:border-ink-mute focus-visible:border-ink focus-visible:ring-2 focus-visible:ring-ink/10 focus-visible:ring-offset-0 md:text-base";
 const fieldInvalid = "border-destructive/70 hover:border-destructive focus-visible:border-destructive focus-visible:ring-destructive/10";
 
 function FieldLabel({ htmlFor, children }: { htmlFor: string; children: string }) {
@@ -91,9 +91,9 @@ export function ContactFields({ answers, errors, onChange, onBlur }: ContactFiel
             >
               <SelectValue placeholder="Selecione" />
             </SelectTrigger>
-            <SelectContent className="max-h-72 rounded-[2px]">
+            <SelectContent className="max-h-72 rounded-lg">
               {UFS.map((uf) => (
-                <SelectItem key={uf} value={uf} className="rounded-[2px] py-2 text-[15px]">
+                <SelectItem key={uf} value={uf} className="rounded-md py-2 text-[15px]">
                   {uf}
                 </SelectItem>
               ))}

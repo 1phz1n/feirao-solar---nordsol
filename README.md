@@ -38,12 +38,13 @@ src/
 ```
 
 ## Identidade visual
-Mesma base do site nordsolabc.netlify.app:
-- Fonte **Barlow** (300 a 800).
-- Grafite `#2f2e33` (fundos escuros e textos), laranja `#e46523` (destaques e botões),
-  cinza claro `#f0f0f0` (fundo das etapas), bordas `#e2e2e2`.
-- Cantos retos (2px) e textura diagonal no fundo escuro.
-- As cores ficam em `tailwind.config.ts` (`ink`, `sun`) e `src/index.css`.
+- Fonte **Barlow** (a mesma do site nordsolabc.netlify.app).
+- Azul-marinho `#14294b` (textos e arco), laranja `#e46523` (destaques e botões),
+  fundo creme na abertura e cinza claro `#f0f0f0` nas etapas.
+- A abertura ocupa exatamente uma tela (`100svh`), sem rolagem; os tamanhos se ajustam à altura do aparelho
+  e o mascote ocupa o espaço que sobra (some apenas em telas muito baixas).
+- Logo sempre no canto superior esquerdo.
+- Cores em `tailwind.config.ts` (`ink`, `navy`, `sun`) e `src/index.css`.
 
 ## Imagens
 - `src/assets/logo-nordsol.png`: logo oficial NordSol.

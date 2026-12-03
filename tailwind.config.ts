@@ -26,7 +26,7 @@ export default {
         card: { DEFAULT: "hsl(var(--card))", foreground: "hsl(var(--card-foreground))" },
         // Identidade NordSol (mesma paleta do site nordsolabc)
         ink: {
-          DEFAULT: "#2f2e33",
+          DEFAULT: "#14294b",
           dark: "#27262c",
           soft: "#5f5e66",
           mute: "#8d8c93",
@@ -40,6 +40,7 @@ export default {
           wash: "#fdf1ea",
         },
         whatsapp: "#25a35a",
+        navy: "#14294b", // azul-marinho da logo, usado na abertura
       },
       borderRadius: {
         lg: "var(--radius)",

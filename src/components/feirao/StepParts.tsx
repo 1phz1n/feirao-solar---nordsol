@@ -39,7 +39,7 @@ type StepActionsProps = {
   onNext?: () => void;
 };
 
-const actionBase = "h-12 rounded-[2px] text-sm font-semibold uppercase tracking-[0.08em] transition-colors";
+const actionBase = "h-12 rounded-lg text-sm font-semibold uppercase tracking-[0.08em] transition-colors";
 
 export function StepActions({ onBack, nextLabel, ready, nextType = "button", onNext }: StepActionsProps) {
   return (

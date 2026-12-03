@@ -21,7 +21,7 @@ export function SuccessScreen() {
 
         <Button
           asChild
-          className="mt-7 h-14 w-full rounded-[2px] bg-sun px-4 text-[15px] font-semibold uppercase tracking-[0.06em] text-white hover:bg-sun-dark"
+          className="mt-7 h-14 w-full rounded-xl bg-sun px-4 text-[15px] font-semibold uppercase tracking-[0.06em] text-white hover:bg-sun-dark"
         >
           <a href={WHATSAPP_GROUP_URL} target="_blank" rel="noopener noreferrer">
             Liberar meu acesso ao Grupo VIP

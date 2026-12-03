@@ -60,7 +60,7 @@ export function OptionGroup({ options, value, onChange, labelledBy, describedBy,
             onClick={() => onChange(option)}
             onKeyDown={(e) => onKeyDown(e, i)}
             className={cn(
-              "flex min-h-[52px] items-center justify-center rounded-[2px] border bg-white px-3 py-2.5 text-center text-[15px] font-semibold leading-snug text-ink transition-[background-color,border-color,box-shadow] duration-150 sm:min-h-14 sm:text-base",
+              "flex min-h-[52px] items-center justify-center rounded-lg border bg-white px-3 py-2.5 text-center text-[15px] font-semibold leading-snug text-ink transition-[background-color,border-color,box-shadow] duration-150 sm:min-h-14 sm:text-base",
               "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2",
               selected
                 ? "border-sun bg-sun-wash shadow-[inset_0_0_0_1px_#e46523]"
