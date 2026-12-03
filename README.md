@@ -37,7 +37,14 @@ src/
   assets/                    logo oficial e foto da landing
 ```
 
+## Identidade visual
+Mesma base do site nordsolabc.netlify.app:
+- Fonte **Barlow** (300 a 800).
+- Grafite `#2f2e33` (fundos escuros e textos), laranja `#e46523` (destaques e botões),
+  cinza claro `#f0f0f0` (fundo das etapas), bordas `#e2e2e2`.
+- Cantos retos (2px) e textura diagonal no fundo escuro.
+- As cores ficam em `tailwind.config.ts` (`ink`, `sun`) e `src/index.css`.
+
 ## Imagens
 - `src/assets/logo-nordsol.png`: logo oficial NordSol.
-- `src/assets/hero-solar.jpg`: foto do Unsplash (licença Unsplash, uso comercial livre).
-  Para usar uma foto própria, substitua o arquivo mantendo o nome.
+- `src/assets/mascote-nordsol.webp`: mascote da campanha com fundo transparente.

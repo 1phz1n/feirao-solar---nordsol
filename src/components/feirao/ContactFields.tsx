@@ -13,13 +13,13 @@ type ContactFieldsProps = {
 };
 
 const fieldBase =
-  "h-14 rounded-xl border-input bg-white px-4 text-base text-navy-900 shadow-none transition-[border-color,box-shadow] placeholder:text-navy-300 hover:border-navy-300 focus-visible:border-navy-600 focus-visible:ring-4 focus-visible:ring-navy-600/10 focus-visible:ring-offset-0 md:text-base";
-const fieldInvalid = "border-destructive/70 bg-red-50/40 hover:border-destructive focus-visible:border-destructive focus-visible:ring-destructive/10";
+  "h-12 rounded-[2px] border-ink-line bg-white px-3.5 text-base text-ink shadow-none transition-[border-color,box-shadow] placeholder:text-ink-mute/70 hover:border-ink-mute focus-visible:border-ink focus-visible:ring-2 focus-visible:ring-ink/10 focus-visible:ring-offset-0 md:text-base";
+const fieldInvalid = "border-destructive/70 hover:border-destructive focus-visible:border-destructive focus-visible:ring-destructive/10";
 
 function FieldLabel({ htmlFor, children }: { htmlFor: string; children: string }) {
   return (
-    <Label htmlFor={htmlFor} className="mb-2 block text-sm font-semibold text-navy-800">
-      {children} <span className="text-sun-600" aria-hidden="true">*</span>
+    <Label htmlFor={htmlFor} className="mb-1.5 block text-[13px] font-semibold text-ink">
+      {children}
     </Label>
   );
 }
@@ -28,7 +28,7 @@ export function ContactFields({ answers, errors, onChange, onBlur }: ContactFiel
   const describe = (f: ContactField) => (errors[f] ? `${f}-erro` : undefined);
 
   return (
-    <div className="space-y-5">
+    <div className="space-y-4">
       <div>
         <FieldLabel htmlFor="nome">Nome completo</FieldLabel>
         <Input
@@ -70,7 +70,7 @@ export function ContactFields({ answers, errors, onChange, onBlur }: ContactFiel
         <FieldError id="telefone-erro" message={errors.telefone} />
       </div>
 
-      <div className="grid grid-cols-1 gap-5 sm:grid-cols-[150px_minmax(0,1fr)] sm:gap-4">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-[120px_minmax(0,1fr)] sm:gap-3">
         <div>
           <FieldLabel htmlFor="uf">UF</FieldLabel>
           <Select
@@ -85,15 +85,15 @@ export function ContactFields({ answers, errors, onChange, onBlur }: ContactFiel
               aria-describedby={describe("uf")}
               className={cn(
                 fieldBase,
-                "focus:border-navy-600 focus:ring-4 focus:ring-navy-600/10 focus:ring-offset-0 data-[placeholder]:text-navy-300 [&>svg]:h-5 [&>svg]:w-5 [&>svg]:text-navy-500 [&>svg]:opacity-100",
+                "focus:border-ink focus:ring-2 focus:ring-ink/10 focus:ring-offset-0 data-[placeholder]:text-ink-mute/70 [&>svg]:text-ink-soft [&>svg]:opacity-100",
                 errors.uf && fieldInvalid,
               )}
             >
               <SelectValue placeholder="Selecione" />
             </SelectTrigger>
-            <SelectContent className="max-h-72 rounded-xl">
+            <SelectContent className="max-h-72 rounded-[2px]">
               {UFS.map((uf) => (
-                <SelectItem key={uf} value={uf} className="py-2.5 text-base">
+                <SelectItem key={uf} value={uf} className="rounded-[2px] py-2 text-[15px]">
                   {uf}
                 </SelectItem>
               ))}

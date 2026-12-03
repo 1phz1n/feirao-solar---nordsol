@@ -1,5 +1,4 @@
 import { useRef, type KeyboardEvent } from "react";
-import { Check } from "lucide-react";
 
 import { cn } from "@/lib/utils";
 
@@ -44,7 +43,7 @@ export function OptionGroup({ options, value, onChange, labelledBy, describedBy,
       aria-labelledby={labelledBy}
       aria-describedby={describedBy}
       aria-invalid={invalid || undefined}
-      className="grid grid-cols-2 gap-3 sm:gap-4"
+      className="grid grid-cols-2 gap-2.5 sm:gap-3"
     >
       {options.map((option, i) => {
         const selected = option === value;
@@ -61,26 +60,16 @@ export function OptionGroup({ options, value, onChange, labelledBy, describedBy,
             onClick={() => onChange(option)}
             onKeyDown={(e) => onKeyDown(e, i)}
             className={cn(
-              "relative flex min-h-[76px] items-center justify-center rounded-xl border bg-white px-7 py-3 text-center text-[16px] font-semibold leading-snug text-navy-800 transition-[background-color,border-color,box-shadow,transform] duration-150 sm:min-h-[84px] sm:text-lg",
-              "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy-600 focus-visible:ring-offset-2",
-              "active:scale-[0.985]",
+              "flex min-h-[52px] items-center justify-center rounded-[2px] border bg-white px-3 py-2.5 text-center text-[15px] font-semibold leading-snug text-ink transition-[background-color,border-color,box-shadow] duration-150 sm:min-h-14 sm:text-base",
+              "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2",
               selected
-                ? "border-sun-600 bg-sun-50 text-navy-900 shadow-[inset_0_0_0_1px_hsl(var(--primary))]"
+                ? "border-sun bg-sun-wash shadow-[inset_0_0_0_1px_#e46523]"
                 : invalid
-                  ? "border-destructive/50 hover:border-destructive"
-                  : "border-input hover:border-navy-300 hover:bg-navy-50/40",
+                  ? "border-destructive/60 hover:border-destructive"
+                  : "border-ink-line hover:border-ink-mute",
             )}
           >
             <OptionLabel text={option} />
-            <span
-              aria-hidden="true"
-              className={cn(
-                "absolute right-2.5 top-2.5 flex h-[18px] w-[18px] items-center justify-center rounded-full border transition-colors",
-                selected ? "border-sun-600 bg-sun-500 text-white" : "border-navy-100 bg-white",
-              )}
-            >
-              {selected && <Check className="h-3 w-3 stroke-[3.5]" />}
-            </span>
           </button>
         );
       })}

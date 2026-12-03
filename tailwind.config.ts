@@ -9,8 +9,7 @@ export default {
     container: { center: true, padding: "1.25rem", screens: { "2xl": "1280px" } },
     extend: {
       fontFamily: {
-        sans: ["Inter", "system-ui", "-apple-system", "Segoe UI", "Roboto", "sans-serif"],
-        display: ["Archivo", "Inter", "system-ui", "sans-serif"],
+        sans: ["Barlow", "ui-sans-serif", "system-ui", "sans-serif"],
       },
       colors: {
         border: "hsl(var(--border))",
@@ -25,28 +24,22 @@ export default {
         accent: { DEFAULT: "hsl(var(--accent))", foreground: "hsl(var(--accent-foreground))" },
         popover: { DEFAULT: "hsl(var(--popover))", foreground: "hsl(var(--popover-foreground))" },
         card: { DEFAULT: "hsl(var(--card))", foreground: "hsl(var(--card-foreground))" },
-        // Identidade NordSol
-        navy: {
-          50: "#eef2f8",
-          100: "#d9e1ee",
-          200: "#b3c2da",
-          300: "#8197bb",
-          400: "#57709a",
-          500: "#3b5680",
-          600: "#2b4a72", // azul da logo
-          700: "#203a5e",
-          800: "#172b48",
-          900: "#0f1f36",
+        // Identidade NordSol (mesma paleta do site nordsolabc)
+        ink: {
+          DEFAULT: "#2f2e33",
+          dark: "#27262c",
+          soft: "#5f5e66",
+          mute: "#8d8c93",
+          line: "#e2e2e2",
+          wash: "#f0f0f0",
         },
         sun: {
-          50: "#fff6ed",
-          100: "#ffe9d4",
-          200: "#fdd0a6",
-          400: "#fb9645",
-          500: "#f77b10", // laranja da logo
-          600: "#e0670a",
-          700: "#b9520c",
+          DEFAULT: "#e46523",
+          dark: "#c9551a",
+          soft: "#f2b08c",
+          wash: "#fdf1ea",
         },
+        whatsapp: "#25a35a",
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -54,8 +47,7 @@ export default {
         sm: "calc(var(--radius) - 4px)",
       },
       boxShadow: {
-        soft: "0 1px 2px rgba(15,31,54,0.04), 0 8px 24px -12px rgba(15,31,54,0.12)",
-        lift: "0 1px 2px rgba(15,31,54,0.05), 0 18px 40px -20px rgba(15,31,54,0.22)",
+        card: "0 1px 2px rgba(39,38,44,0.04), 0 12px 32px -18px rgba(39,38,44,0.18)",
       },
     },
   },

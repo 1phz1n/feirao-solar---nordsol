@@ -4,38 +4,41 @@
 
 @layer base {
   :root {
-    --background: 40 20% 98%;          /* off-white */
-    --foreground: 215 57% 14%;         /* navy-900 */
+    --background: 0 0% 100%;
+    --foreground: 252 5% 19%;          /* #2f2e33 */
     --card: 0 0% 100%;
-    --card-foreground: 215 57% 14%;
+    --card-foreground: 252 5% 19%;
     --popover: 0 0% 100%;
-    --popover-foreground: 215 57% 14%;
-    --primary: 27 94% 52%;             /* laranja NordSol */
+    --popover-foreground: 252 5% 19%;
+    --primary: 20 78% 52%;             /* #e46523 */
     --primary-foreground: 0 0% 100%;
-    --secondary: 214 45% 95%;
-    --secondary-foreground: 213 45% 31%;
-    --muted: 214 30% 96%;
-    --muted-foreground: 215 18% 44%;
-    --accent: 27 100% 96%;
-    --accent-foreground: 215 57% 14%;
-    --destructive: 2 68% 48%;
+    --secondary: 0 0% 94%;             /* #f0f0f0 */
+    --secondary-foreground: 252 5% 19%;
+    --muted: 0 0% 94%;
+    --muted-foreground: 250 4% 39%;    /* #5f5e66 */
+    --accent: 0 0% 94%;
+    --accent-foreground: 252 5% 19%;
+    --destructive: 0 72% 46%;
     --destructive-foreground: 0 0% 100%;
-    --border: 216 20% 88%;
-    --input: 216 18% 82%;
-    --ring: 213 45% 31%;
-    --radius: 0.75rem;
+    --border: 0 0% 89%;                /* #e2e2e2 */
+    --input: 0 0% 85%;
+    --ring: 20 78% 52%;
+    --radius: 0.125rem;                /* cantos retos, como no site NordSol */
   }
 
   * { @apply border-border; }
   html { -webkit-text-size-adjust: 100%; }
-  body {
-    @apply bg-background text-foreground font-sans antialiased;
-    font-feature-settings: "cv11", "ss01";
-  }
+  body { @apply bg-background font-sans text-foreground antialiased; }
 }
 
 @layer utilities {
-  /* Archivo condensado para títulos de campanha */
-  .font-condensed { font-family: "Archivo", Inter, sans-serif; font-stretch: 75%; font-variation-settings: "wdth" 75; }
-  .font-semicondensed { font-family: "Archivo", Inter, sans-serif; font-stretch: 87.5%; font-variation-settings: "wdth" 87.5; }
+  /* textura diagonal do site NordSol */
+  .bg-stripes {
+    background-color: #2f2e33;
+    background-image: repeating-linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.035) 0 14px,
+      rgba(255, 255, 255, 0) 14px 28px
+    );
+  }
 }

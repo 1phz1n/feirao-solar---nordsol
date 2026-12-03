@@ -125,7 +125,7 @@ const Index = () => {
         {step === 1 && (
           <section aria-labelledby="titulo-projeto">
             <StepTitle id="titulo-projeto">Informações do projeto</StepTitle>
-            <p id="pergunta-telhado" className="mb-3 text-base font-medium text-navy-700 sm:text-[17px]">
+            <p id="pergunta-telhado" className="mb-2.5 text-[15px] font-medium text-ink-soft">
               Tipo de telhado
             </p>
             <OptionGroup
@@ -145,6 +145,7 @@ const Index = () => {
         {step === 2 && (
           <form onSubmit={submit} noValidate aria-labelledby="titulo-contato">
             <StepTitle id="titulo-contato">Informações de contato</StepTitle>
+            <p className="-mt-3 mb-5 text-center text-[13px] text-ink-mute">Todos os campos são obrigatórios.</p>
             <ContactFields answers={answers} errors={contactErrors} onChange={update} onBlur={blurField} />
             <LgpdNotice />
             <StepActions onBack={goBack} nextLabel="Enviar agora" nextType="submit" ready={contactReady} />
