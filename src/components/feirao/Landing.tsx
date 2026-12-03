@@ -31,9 +31,7 @@ export function Landing({ onStart }: LandingProps) {
           <Swoosh className="mt-[0.6svh] w-[min(64vw,36svh)] lg:w-[min(26vw,40svh)]" />
 
           <p className="mt-[1.8svh] max-w-[30ch] text-[min(4.6vw,2.4svh)] leading-[1.38] text-navy/85 lg:max-w-[36ch] lg:text-[min(1.6vw,2.6svh)]">
-            Preencha suas informações em apenas{" "}
-            <mark className="whitespace-nowrap rounded-md bg-[#fde3c8] px-1.5 font-bold text-navy">1 minuto</mark> e
-            garanta seu acesso ao <strong className="font-bold text-navy">Grupo VIP</strong> do Feirão Online NordSol.
+            Preencha suas informações e garanta seu acesso ao <strong className="font-bold text-navy">Grupo VIP</strong> do Feirão Online NordSol.
           </p>
 
           <Button
