@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 20% 98%;          /* off-white */
+    --foreground: 215 57% 14%;         /* navy-900 */
+    --card: 0 0% 100%;
+    --card-foreground: 215 57% 14%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 57% 14%;
+    --primary: 27 94% 52%;             /* laranja NordSol */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 214 45% 95%;
+    --secondary-foreground: 213 45% 31%;
+    --muted: 214 30% 96%;
+    --muted-foreground: 215 18% 44%;
+    --accent: 27 100% 96%;
+    --accent-foreground: 215 57% 14%;
+    --destructive: 2 68% 48%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 216 20% 88%;
+    --input: 216 18% 82%;
+    --ring: 213 45% 31%;
+    --radius: 0.75rem;
+  }
+
+  * { @apply border-border; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+}
+
+@layer utilities {
+  /* Archivo condensado para títulos de campanha */
+  .font-condensed { font-family: "Archivo", Inter, sans-serif; font-stretch: 75%; font-variation-settings: "wdth" 75; }
+  .font-semicondensed { font-family: "Archivo", Inter, sans-serif; font-stretch: 87.5%; font-variation-settings: "wdth" 87.5; }
+}
