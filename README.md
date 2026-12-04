@@ -38,19 +38,19 @@ src/
 ```
 
 ## Identidade visual
-- Fonte **Barlow** (a mesma do site nordsolabc.netlify.app).
+- Fonte **Barlow** (a mesma do site nordsolabc.netlify.app); "Cadastro concluído!" em Exo 2 Black Italic.
 - Fundo azul-marinho profundo em todas as telas (o mesmo da logo da campanha), com cantos de luz laranja e azul
   (`src/assets/canto-luz.svg`); textos em branco, laranja `#e46523` nos destaques e botões; formulário em cartão azul escuro.
-- Título da abertura: arte "Feirão Online NordSol" (`titulo-feirao.webp`), com o fundo removido para se fundir na página.
+- Título da abertura: logo "Feirão Online NordSol" (`titulo-feirao.webp`), com o fundo removido para se fundir na página.
 - A abertura ocupa exatamente uma tela (`100svh`), sem rolagem; os tamanhos se ajustam à altura do aparelho
   e o mascote ocupa o espaço que sobra (some apenas em telas muito baixas).
-- Logo da campanha "Feirão Online NordSol" como título da abertura.
-- Cores em `tailwind.config.ts` (`ink`, `navy`, `sun`) e `src/index.css`.
+- Cores em `tailwind.config.ts` (`sun`) e `src/index.css` (fundo e variáveis do tema).
 
 ## Imagens
+- `src/assets/titulo-feirao.webp`: logo da campanha (arte enviada pelo cliente, fundo removido).
+- `src/assets/canto-luz.svg`: cantos de luz laranja e azul do fundo.
 - `src/assets/mascote-nordsol.webp`: mascote apontando (abertura), fundo transparente.
 - `src/assets/mascote-feliz.webp`: mascote comemorando (liberação do Grupo VIP), fundo transparente.
-- `src/assets/fundo-solar.webp`: foto de telhado de telha com placas solares (enviada pelo cliente), ao fundo do mascote, se fundindo no preto com degradê suave.
+- `src/assets/fundo-solar.webp`: foto de telhado de telha com placas solares (enviada pelo cliente), ao fundo do mascote, se fundindo no fundo azul com degradê suave.
 - `src/assets/inversor-goodwe.webp`: foto oficial do inversor GoodWe XS G3 (site da GoodWe), fundo transparente.
-- Títulos principais na fonte Exo 2 (Black Italic), mais quadrada; o restante em Barlow.
 - O cenário (foto + inversor) fica em `src/components/feirao/MascotScene.tsx`, usado na abertura e na tela do Grupo VIP.
