@@ -1,8 +1,8 @@
 import mascote from "@/assets/mascote-nordsol.webp";
-import titulo from "@/assets/titulo-feirao.webp";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { CampaignLayout, ctaClass } from "./CampaignLayout";
+import { CampaignLogo } from "./CampaignLogo";
 import { MascotScene, SolarBackdrop } from "./MascotScene";
 
 type LandingProps = { onStart: () => void };
@@ -16,15 +16,8 @@ export function Landing({ onStart }: LandingProps) {
     <CampaignLayout fit="screen" backdrop={<SolarBackdrop mascot={mascote} />}>
       <main className="relative z-10 flex min-h-0 flex-1 flex-col lg:mx-auto lg:grid lg:w-full lg:max-w-6xl lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-6 lg:px-12">
         <section className="flex shrink-0 flex-col items-center px-5 pt-[2.5svh] text-center animate-in fade-in-0 slide-in-from-bottom-2 duration-500 sm:px-8 lg:justify-center lg:pb-[6svh] lg:pt-0">
-          <h1 className="-mx-4">
-            <img
-              src={titulo}
-              alt="Feirão Online NordSol"
-              width={1050}
-              height={300}
-              className="mx-auto h-auto w-[min(96vw,58svh)] select-none drop-shadow-[0_4px_14px_rgba(1,14,30,0.65)] lg:w-[min(46vw,80svh)]"
-              draggable={false}
-            />
+          <h1 className="mx-auto w-[min(92vw,54svh)] lg:w-[min(44vw,76svh)]">
+            <CampaignLogo className="drop-shadow-[0_4px_14px_rgba(1,14,30,0.6)]" />
           </h1>
 
           <h2 className="mt-[2.4svh] text-[min(8.6vw,4.3svh)] font-extrabold leading-[1.02] tracking-[-0.015em] text-white lg:text-[min(3.6vw,5.6svh)]">

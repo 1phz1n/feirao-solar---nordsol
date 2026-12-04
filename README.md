@@ -44,7 +44,7 @@ src/
 - Título da abertura: arte "Feirão Online NordSol" (`titulo-feirao.webp`), com o fundo removido para se fundir na página.
 - A abertura ocupa exatamente uma tela (`100svh`), sem rolagem; os tamanhos se ajustam à altura do aparelho
   e o mascote ocupa o espaço que sobra (some apenas em telas muito baixas).
-- Logo da campanha "Feirão Online NordSol" como título da abertura.
+- Logo da campanha "Feirão Online NordSol" como título da abertura, desenhada em vetor (`CampaignLogo.tsx`, fonte Montserrat Black Italic), nítida em qualquer tamanho.
 - Cores em `tailwind.config.ts` (`ink`, `navy`, `sun`) e `src/index.css`.
 
 ## Imagens
